@@ -1,0 +1,10 @@
+{
+  "name": "spriteskin",
+  "version": "1.0.0",
+  "description": "Connect Gemini CLI to SpriteSkin MCP for 64x64 Java PNGs, true 128x128 Bedrock HD .mcpack skins, conversational edits, and 64x32 AI capes.",
+  "mcpServers": {
+    "spriteskin": {
+      "httpUrl": "https://spriteskin.com/mcp"
+    }
+  }
+}

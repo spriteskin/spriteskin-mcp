@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spriteskin": {
+      "type": "http",
+      "url": "https://spriteskin.com/mcp"
+    }
+  }
+}
